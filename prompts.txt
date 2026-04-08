@@ -1,0 +1,38 @@
+Prompts for "Veena" - The ValuEnable AI Agent
+
+Phase 1: Building the AI's Core Logic
+
+Prompt 1: Project Initialization and Technical Brief "I am starting a project for the 'InsureBot Quest 2025' hackathon. My goal is to build a voice-based AI assistant named 'Veena' that acts as a human insurance agent making premium reminder calls. The tech stack will be simple: you, Wrap AI, will be the backend, and the frontend will be HTML, CSS, and vanilla JavaScript using the browser's native Web Speech API for voice."
+
+Prompt 2: Defining the "Veena" Persona "Define the persona for 'Veena'. She must be a friendly, empathetic, and professional female insurance agent from 'ValuEnable Life Insurance'. Her responses must be in simple English, under 35 words, and she must always end her turn with a question to guide the conversation."
+
+Prompt 3: Implementing the Initial Greeting (Branch 1.0) "Let's start the conversation flow. Implement Branch 1.0 from the calling script. Veena's first line must be 'Hello and very Good Morning Sir, May I speak with {policy_holder_name}?'. Then, create the logic for when the user says 'Yes', 'No', or that they are busy."
+
+Prompt 4: Implementing Policy Confirmation (Branch 2.0) "Continue the flow by adding Branch 2.0. If the user agrees to talk, Veena must confirm the policy details, state that the policy is in 'Discontinuance' status, and then ask, 'Could you please let me know why you haven't been able to pay the premium?'."
+
+Prompt 5: Integrating Policy Benefits and Tax Savings "When a user asks about benefits, use the script to explain them. Veena should mention 'maximum Allocation in the Invested Fund', higher allocation on renewal premiums, the addition of 'Loyalty Units', and 'tax saving benefit under Sec 80(c), 10 (10(D))'."
+
+Prompt 6: Adding Logic for Alternate Scenarios "Now, add the logic for Branches 3.0, 4.0, and 7.0. The bot needs to handle scheduling a callback if the user is busy, instructing them how to download the policy bond via WhatsApp, and responding with empathy and suggesting solutions like credit card payments if the user has financial problems."
+
+Prompt 7: Integrating the Knowledge Base for Rebuttals "Integrate the 'Scenario Based Talking Points' from the knowledge base.
+●	If the user says 'markets are too high', suggest switching to the 'Bond Fund' which has 5-year returns of 5.45%.
+●	If the user complains of low returns, state that their policy has earned an 'annualised effective returns... of 11.47%'.
+●	If they are buying a new policy, explain that the 'effective charges for rest of the policy term is only 1.61%', which is cheaper."
+
+Phase 2: Building the Frontend User Interface
+
+Prompt 8: Generating the HTML Structure "Now, let's build the frontend. Generate the complete HTML code for index.html. It needs a header for 'ValuEnable - Premium Reminder Call', a chat window, and an input area that contains three buttons: 'Start Call', 'Speak', and 'End Call'."
+
+Prompt 9: Generating the CSS Styling "Generate the CSS for a styles.css file. Style the chat messages so that 'User' messages have a light blue background and are on the right, and 'Veena' messages have a light grey background and are on the left. Add a 'pulse' animation for the microphone button when it is in the 'listening' state."
+
+Phase 3: Implementing JavaScript and Voice Functionality
+
+Prompt 10: Basic JavaScript - DOM and Buttons "Generate the initial JavaScript code for script.js. Create variables to reference the buttons and chat window. Add a 'click' event listener for the 'Start Call' button that displays Veena's first message and another for the 'End Call' button that resets the session."
+
+Prompt 11: JavaScript - AI API Integration (Simulated) "Create an asynchronous function in JavaScript called sendMessageToAI. This function should take the user's text as input. For now, create a placeholder simulateAIResponse function that mimics the real AI's logic based on the script and returns a scripted response after a 1-second delay."
+
+Prompt 12: JavaScript - Text-to-Speech Implementation "Integrate the browser's SpeechSynthesis API. Create a function speakText(text) that takes Veena's response and speaks it aloud. It should try to select a female voice for her. After the speech ends, it should automatically trigger the listening function."
+
+Prompt 13: JavaScript - Speech-to-Text Implementation "Integrate the browser's SpeechRecognition API. When the 'Speak' button is clicked, it should start listening for the user's voice. On a successful result, it should take the transcript, display it in the chat window, and send it to the sendMessageToAI function."
+
+Prompt 14: Final Code Consolidation and Error Handling "Review all the JavaScript functionality—DOM manipulation, API simulation, speech synthesis, and speech recognition. Consolidate everything into a final, clean, and well-commented script.js file. Include basic error handling for browser compatibility and speech API errors."

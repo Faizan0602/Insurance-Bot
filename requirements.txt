@@ -1,0 +1,217 @@
+# ValuEnable Insurance Bot - System Requirements
+
+## Browser Requirements
+
+### Recommended Browsers
+- Google Chrome 88+ (Recommended for best speech recognition)
+- Microsoft Edge 88+
+- Mozilla Firefox 85+ (Limited speech support)
+- Safari 14+ (macOS/iOS only)
+
+### Required Browser Features
+- Web Speech API support (Speech Recognition)
+- Speech Synthesis API support (Text-to-Speech)  
+- Microphone access permissions
+- Audio playback capabilities
+- ES6+ JavaScript support
+- CSS Grid and Flexbox support
+
+## System Requirements
+
+### Windows
+- Windows 10 or later
+- 4GB RAM minimum, 8GB recommended
+- Built-in or external microphone
+- Speakers or headphones
+- Stable internet connection
+
+### macOS  
+- macOS 10.14 (Mojave) or later
+- 4GB RAM minimum, 8GB recommended
+- Built-in or external microphone
+- Speakers or headphones
+- Stable internet connection
+
+### Mobile Devices
+- iOS 14+ (Safari browser)
+- Android 8+ (Chrome browser)
+- Microphone access enabled
+- Sufficient storage for audio processing
+
+## Network Requirements
+- Minimum: 1 Mbps broadband connection
+- Recommended: 5+ Mbps for optimal performance
+- Low latency connection (<100ms ping)
+- Stable connection (minimal packet loss)
+
+## Hardware Requirements
+
+### Microphone
+- **Built-in laptop/desktop microphone** (Basic)
+- **USB/3.5mm external microphone** (Better quality)
+- **Headset with microphone** (Recommended for noise cancellation)
+- **Professional microphone** (Best for call centers)
+
+### Audio Output
+- Built-in speakers (Basic)
+- External speakers (Better)
+- Headphones/Headset (Recommended for privacy)
+
+### Processing Power
+- **Minimum**: Intel i3 / AMD Ryzen 3 equivalent
+- **Recommended**: Intel i5 / AMD Ryzen 5 or better
+- **RAM**: 4GB minimum, 8GB recommended
+- **Storage**: 1GB available space
+
+## Installation & Setup
+
+### No Installation Required
+This is a web-based application that runs directly in your browser:
+
+1. **Download** or clone the project files
+2. **Extract** to a local folder (if zipped)
+3. **Open** `index.html` in your preferred browser
+4. **Allow** microphone permissions when prompted
+5. **Test** audio output by starting a call
+
+### Browser Permissions Setup
+
+#### Chrome/Edge
+1. Click the microphone icon in the address bar
+2. Select "Always allow" for microphone access
+3. Refresh the page if needed
+
+#### Safari
+1. Go to Safari > Preferences > Websites
+2. Select "Microphone" from the left sidebar
+3. Set permissions to "Allow" for the site
+
+#### Firefox
+1. Click the shield icon in the address bar
+2. Enable microphone permissions
+3. Reload the page
+
+## Development Requirements
+
+### For Developers/Customization
+- **Code Editor**: VS Code, Sublime Text, or similar
+- **Local Server**: Live Server extension or Python http.server
+- **Version Control**: Git (optional but recommended)
+- **Testing Tools**: Browser developer tools
+
+### Development Setup
+```bash
+# Clone repository (if using Git)
+git clone [repository-url]
+cd bot
+
+# Start local development server
+# Option 1: VS Code Live Server
+# Right-click on index.html -> "Open with Live Server"
+
+# Option 2: Python HTTP Server
+python -m http.server 8000
+
+# Option 3: Node.js HTTP Server
+npx http-server -p 8000
+```
+
+## Troubleshooting Common Issues
+
+### Speech Recognition Not Working
+- **Check Browser**: Use Chrome or Edge for best results
+- **Microphone Access**: Ensure permissions are granted
+- **Audio Input**: Test microphone in system settings
+- **Background Noise**: Use in quiet environment
+
+### Audio Output Issues  
+- **System Volume**: Check OS audio settings
+- **Browser Audio**: Ensure site can play audio
+- **Audio Devices**: Test with different output devices
+- **Browser Cache**: Clear cache and reload
+
+### Performance Issues
+- **Close Other Tabs**: Reduce browser memory usage
+- **Restart Browser**: Clear temporary files
+- **Update Browser**: Use latest browser version
+- **System Resources**: Close unnecessary applications
+
+## Security Considerations
+
+### Data Privacy
+- All conversations processed locally in browser
+- No audio data transmitted to external servers
+- Policy data currently hardcoded (sample only)
+- Microphone access limited to application use
+
+### Production Deployment
+- Use HTTPS for microphone access requirements
+- Implement proper authentication for policy data
+- Add encryption for sensitive customer information
+- Set up proper CORS headers for API access
+
+## Performance Optimization
+
+### For Best Results
+- **Close unnecessary browser tabs**
+- **Use wired internet connection**
+- **Position microphone 6-12 inches from mouth**
+- **Speak clearly and at moderate pace**
+- **Use in quiet environment**
+- **Keep browser updated**
+
+### Browser-Specific Tips
+
+#### Chrome
+- Enable "Use hardware acceleration" in settings
+- Clear browsing data regularly
+- Disable unnecessary extensions
+
+#### Edge
+- Enable hardware acceleration
+- Use "Efficiency mode" for better performance
+- Clear cache periodically
+
+#### Safari
+- Enable "Develop" menu for debugging
+- Disable unnecessary website features
+- Update to latest version
+
+## API Integration Requirements
+
+### For AI Integration
+- **OpenAI API**: GPT-3.5/4 for advanced responses
+- **Google Cloud**: Speech-to-Text and Text-to-Speech
+- **Azure Cognitive**: Speech Services
+- **AWS**: Amazon Transcribe and Polly
+
+### Database Integration
+- **MySQL/PostgreSQL**: For policy data storage
+- **MongoDB**: For conversation logs
+- **Redis**: For session management
+- **API Gateway**: For secure data access
+
+## Deployment Options
+
+### Local Deployment
+- Simply open `index.html` in browser
+- No server required for basic functionality
+- Suitable for testing and development
+
+### Web Server Deployment
+- Upload files to web hosting service
+- Ensure HTTPS for microphone access
+- Configure proper MIME types
+- Set up SSL certificate
+
+### Enterprise Deployment
+- Deploy on company intranet
+- Integrate with existing CRM systems
+- Set up load balancing for multiple users
+- Implement monitoring and analytics
+
+---
+
+**Last Updated**: January 2025
+**Tested On**: Chrome 120+, Edge 120+, Safari 17+
+**Support**: See README.md for troubleshooting guide
